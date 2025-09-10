@@ -1,0 +1,42 @@
+# Core dependencies
+text-lloom>=0.7.5
+pandas>=1.5.0
+numpy>=1.20.0
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Data processing
+scipy>=1.0.0
+scikit-learn>=1.0.0
+
+# Visualization
+plotly>=5.0.0
+bokeh>=2.4.0
+
+# Jupyter and interactive tools
+jupyter>=1.0.0
+ipywidgets>=8.1.2
+notebook>=6.4.0
+
+# Text processing and NLP
+nltk>=3.8.1
+tiktoken>=0.7.0
+
+# API and web
+openai>=1.23.1
+requests>=2.28.0
+
+# Utilities
+tqdm>=4.64.0
+yaspin>=3.0.2
+pathos>=0.3.0
+
+# Development and testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
+
+# Documentation
+sphinx>=5.0.0
+sphinx-rtd-theme>=1.0.0
