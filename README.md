@@ -179,9 +179,3 @@ If you use this project in your research, please cite:
 - Built using the [text_lloom](https://github.com/yourusername/text_lloom) library
 - Inspired by research in AI ethics and computational social science
 - Dataset contains academic papers from various AI ethics conferences and journals
-
-## Contact
-
-Artin Majd - [your.email@example.com](mailto:your.email@example.com)
-
-Project Link: [https://github.com/yourusername/ai-ethics-concept-analysis](https://github.com/yourusername/ai-ethics-concept-analysis)
